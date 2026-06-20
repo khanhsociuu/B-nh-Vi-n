@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đại Nam Care — Đặt lịch khám sức khỏe online</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="toast-wrap" id="toastWrap"></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><span class="brand-mark">DN</span> Đại Nam Care</div>
+    <nav class="tabs" id="tabsNav"></nav>
+    <div class="nav-right">
+      <span id="whoBadge"></span>
+      <button class="btn btn-primary" onclick="goTab('booking')">Đặt lịch ngay</button>
+    </div>
+  </div>
+</header>
+
+<main id="app"><div class="container" style="padding:80px 0;text-align:center;color:var(--ink-soft);"><span class="spinner"></span> Đang tải...</div></main>
+
+<button class="chat-fab" onclick="toggleChat()">💬</button>
+<div class="chat-win" id="chatWin">
+  <div class="chat-head">
+    <div><b>Tư vấn viên ảo</b><span>Đang hoạt động tự động</span></div>
+    <button onclick="toggleChat()">✕</button>
+  </div>
+  <div class="chat-body" id="chatBody"></div>
+  <div class="chat-quick" id="chatQuick"></div>
+  <div class="chat-input">
+    <input id="chatInput" placeholder="Nhập câu hỏi của bạn..." onkeydown="if(event.key==='Enter')sendChat()">
+    <button onclick="sendChat()">Gửi</button>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div>© 2026 Đại Nam Care · Đồ án Công nghệ phần mềm · Khoa CNTT, ĐH Đại Nam</div>
+    <div>Phiên bản full-stack: dữ liệu lưu trữ thật trên server, không mất khi tải lại trang.</div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
